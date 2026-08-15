@@ -1,0 +1,7 @@
+Nombre: Eduardo Miranda
+Rol en el proyecto: Full Stack Developer
+Repositorio: FatOrderBackend (Django REST) y FatOrder (App Android nativa)
+Responsabilidades:
+- Desarrollo del backend (Django REST Framework)
+- Desarrollo de la app Android nativa (Kotlin)
+- Integracion API <-> App
